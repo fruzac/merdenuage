@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T22:22+00:00",
+ "generated": "2026-12-15T11:56+00:00",
  "models": [
   "AROME",
   "ICON-D2"
@@ -34,111 +34,92 @@
    "valley_id": "grenoble",
    "days": [
     {
-     "date": "2026-12-15",
-     "sunrise": "08:08",
-     "sea": 15,
-     "sky": 69,
-     "worth": 12,
-     "agreement": 61,
-     "top": 709,
+     "date": "2026-12-16",
+     "sunrise": "08:09",
+     "sea": 0,
+     "sky": 100,
+     "worth": 0,
+     "agreement": 100,
+     "top": null,
      "deep": false,
      "mid": 0,
-     "high": 52,
+     "high": 0,
      "persist": 0,
      "models": {
       "AROME": {
        "sea": 0,
-       "sky": 40,
+       "sky": 99,
        "top": null,
        "deep": false,
        "low": 0,
        "mid": 0,
-       "high": 100,
-       "rh_summit": 70,
-       "inversion": 7.3,
-       "wind": 6,
+       "high": 1,
+       "rh_summit": 30,
+       "inversion": 13.1,
+       "wind": 33,
        "parts": {
         "couche": 0.0,
         "sous_sommet": 0.0,
-        "sec": 0.73,
+        "sec": 1.0,
         "inversion": 1.0,
-        "vent": 1.0,
-        "ciel": 0.4
+        "vent": 0.27,
+        "ciel": 0.99
        }
       },
       "ICON-D2": {
-       "sea": 39,
-       "sky": 98,
-       "top": 709,
+       "sea": 0,
+       "sky": 100,
+       "top": null,
        "deep": false,
-       "low": 50,
+       "low": 96,
        "mid": 0,
-       "high": 3,
-       "rh_summit": 79,
-       "inversion": 5.7,
-       "wind": 7,
+       "high": 0,
+       "rh_summit": 49,
+       "inversion": 10.9,
+       "wind": 14,
        "parts": {
-        "couche": 0.45,
-        "sous_sommet": 1.0,
-        "sec": 0.43,
-        "inversion": 0.95,
+        "couche": 0.25,
+        "sous_sommet": 0.0,
+        "sec": 1.0,
+        "inversion": 1.0,
         "vent": 1.0,
-        "ciel": 0.98
+        "ciel": 1.0
        }
       }
      }
     },
     {
-     "date": "2026-12-16",
-     "sunrise": "08:09",
-     "sea": 38,
-     "sky": 76,
-     "worth": 33,
-     "agreement": 0,
-     "top": 486,
+     "date": "2026-12-17",
+     "sunrise": "08:10",
+     "sea": 0,
+     "sky": 9,
+     "worth": 0,
+     "agreement": 100,
+     "top": null,
      "deep": false,
-     "mid": 0,
-     "high": 39,
+     "mid": 91,
+     "high": 0,
      "persist": 0,
      "models": {
-      "AROME": {
+      "AROME": null,
+      "ICON-D2": {
        "sea": 0,
-       "sky": 100,
+       "sky": 9,
        "top": null,
        "deep": false,
        "low": 0,
-       "mid": 0,
+       "mid": 91,
        "high": 0,
-       "rh_summit": 29,
-       "inversion": 12.9,
-       "wind": 32,
+       "rh_summit": 55,
+       "inversion": 6.3,
+       "wind": 52,
        "parts": {
         "couche": 0.0,
         "sous_sommet": 0.0,
         "sec": 1.0,
         "inversion": 1.0,
-        "vent": 0.31,
-        "ciel": 1.0
-       }
-      },
-      "ICON-D2": {
-       "sea": 100,
-       "sky": 53,
-       "top": 486,
-       "deep": false,
-       "low": 100,
-       "mid": 0,
-       "high": 78,
-       "rh_summit": 49,
-       "inversion": 10.5,
-       "wind": 13,
-       "parts": {
-        "couche": 1.0,
-        "sous_sommet": 1.0,
-        "sec": 1.0,
-        "inversion": 1.0,
-        "vent": 1.0,
-        "ciel": 0.53
+        "vent": 0.0,
+        "ciel": 0.09
        }
       }
      }
@@ -157,111 +138,92 @@
    "valley_id": "gresivaudan",
    "days": [
     {
-     "date": "2026-12-15",
-     "sunrise": "08:08",
-     "sea": 37,
-     "sky": 80,
-     "worth": 33,
-     "agreement": 2,
-     "top": 691,
-     "deep": false,
-     "mid": 0,
-     "high": 33,
-     "persist": 0,
-     "models": {
-      "AROME": {
-       "sea": 0,
-       "sky": 62,
-       "top": null,
-       "deep": false,
-       "low": 0,
-       "mid": 0,
-       "high": 63,
-       "rh_summit": 63,
-       "inversion": 10.1,
-       "wind": 18,
-       "parts": {
-        "couche": 0.0,
-        "sous_sommet": 0.0,
-        "sec": 0.96,
-        "inversion": 1.0,
-        "vent": 0.89,
-        "ciel": 0.62
-       }
-      },
-      "ICON-D2": {
-       "sea": 98,
-       "sky": 98,
-       "top": 691,
-       "deep": false,
-       "low": 100,
-       "mid": 0,
-       "high": 3,
-       "rh_summit": 62,
-       "inversion": 10.8,
-       "wind": 16,
-       "parts": {
-        "couche": 1.0,
-        "sous_sommet": 1.0,
-        "sec": 0.99,
-        "inversion": 1.0,
-        "vent": 0.97,
-        "ciel": 0.98
-       }
-      }
-     }
-    },
-    {
      "date": "2026-12-16",
      "sunrise": "08:09",
      "sea": 0,
-     "sky": 96,
+     "sky": 100,
      "worth": 0,
      "agreement": 100,
      "top": null,
      "deep": false,
      "mid": 0,
-     "high": 6,
+     "high": 0,
      "persist": 0,
      "models": {
       "AROME": {
        "sea": 0,
-       "sky": 95,
+       "sky": 100,
        "top": null,
        "deep": false,
        "low": 0,
        "mid": 0,
-       "high": 8,
-       "rh_summit": 31,
-       "inversion": 13.5,
+       "high": 0,
+       "rh_summit": 32,
+       "inversion": 14.0,
        "wind": 28,
        "parts": {
         "couche": 0.0,
         "sous_sommet": 0.0,
         "sec": 1.0,
         "inversion": 1.0,
-        "vent": 0.5,
-        "ciel": 0.95
+        "vent": 0.49,
+        "ciel": 1.0
        }
       },
       "ICON-D2": {
        "sea": 0,
-       "sky": 98,
+       "sky": 100,
        "top": null,
        "deep": false,
-       "low": 3,
+       "low": 0,
        "mid": 0,
-       "high": 4,
-       "rh_summit": 41,
-       "inversion": 13.8,
-       "wind": 23,
+       "high": 0,
+       "rh_summit": 44,
+       "inversion": 13.1,
+       "wind": 21,
        "parts": {
         "couche": 0.0,
         "sous_sommet": 0.0,
         "sec": 1.0,
         "inversion": 1.0,
-        "vent": 0.7,
-        "ciel": 0.98
+        "vent": 0.77,
+        "ciel": 1.0
+       }
+      }
+     }
+    },
+    {
+     "date": "2026-12-17",
+     "sunrise": "08:10",
+     "sea": 0,
+     "sky": 59,
+     "worth": 0,
+     "agreement": 100,
+     "top": null,
+     "deep": false,
+     "mid": 39,
+     "high": 3,
+     "persist": 0,
+     "models": {
+      "AROME": null,
+      "ICON-D2": {
+       "sea": 0,
+       "sky": 59,
+       "top": null,
+       "deep": false,
+       "low": 0,
+       "mid": 39,
+       "high": 3,
+       "rh_summit": 55,
+       "inversion": 7.9,
+       "wind": 41,
+       "parts": {
+        "couche": 0.0,
+        "sous_sommet": 0.0,
+        "sec": 1.0,
+        "inversion": 1.0,
+        "vent": 0.0,
+        "ciel": 0.59
        }
       }
      }
@@ -280,83 +242,28 @@
    "valley_id": "grenoble",
    "days": [
     {
-     "date": "2026-12-15",
-     "sunrise": "08:08",
-     "sea": 20,
-     "sky": 69,
-     "worth": 16,
-     "agreement": 47,
-     "top": 709,
-     "deep": false,
-     "mid": 0,
-     "high": 52,
-     "persist": 0,
-     "models": {
-      "AROME": {
-       "sea": 0,
-       "sky": 40,
-       "top": null,
-       "deep": false,
-       "low": 0,
-       "mid": 0,
-       "high": 100,
-       "rh_summit": 57,
-       "inversion": 14.6,
-       "wind": 16,
-       "parts": {
-        "couche": 0.0,
-        "sous_sommet": 0.0,
-        "sec": 1.0,
-        "inversion": 1.0,
-        "vent": 0.95,
-        "ciel": 0.4
-       }
-      },
-      "ICON-D2": {
-       "sea": 53,
-       "sky": 98,
-       "top": 709,
-       "deep": false,
-       "low": 50,
-       "mid": 0,
-       "high": 3,
-       "rh_summit": 58,
-       "inversion": 11.5,
-       "wind": 18,
-       "parts": {
-        "couche": 0.45,
-        "sous_sommet": 1.0,
-        "sec": 1.0,
-        "inversion": 1.0,
-        "vent": 0.9,
-        "ciel": 0.98
-       }
-      }
-     }
-    },
-    {
      "date": "2026-12-16",
      "sunrise": "08:09",
-     "sea": 26,
-     "sky": 76,
-     "worth": 23,
-     "agreement": 31,
-     "top": 486,
+     "sea": 0,
+     "sky": 100,
+     "worth": 0,
+     "agreement": 100,
+     "top": null,
      "deep": false,
      "mid": 0,
-     "high": 39,
+     "high": 0,
      "persist": 0,
      "models": {
       "AROME": {
        "sea": 0,
-       "sky": 100,
+       "sky": 99,
        "top": null,
        "deep": false,
        "low": 0,
        "mid": 0,
-       "high": 0,
-       "rh_summit": 31,
-       "inversion": 16.1,
+       "high": 1,
+       "rh_summit": 33,
+       "inversion": 16.4,
        "wind": 39,
        "parts": {
         "couche": 0.0,
@@ -364,27 +271,63 @@
         "sec": 1.0,
         "inversion": 1.0,
         "vent": 0.05,
-        "ciel": 1.0
+        "ciel": 0.99
        }
       },
       "ICON-D2": {
-       "sea": 69,
-       "sky": 53,
-       "top": 486,
+       "sea": 0,
+       "sky": 100,
+       "top": null,
        "deep": false,
-       "low": 100,
+       "low": 96,
        "mid": 0,
-       "high": 78,
-       "rh_summit": 40,
-       "inversion": 14.2,
-       "wind": 37,
+       "high": 0,
+       "rh_summit": 39,
+       "inversion": 14.7,
+       "wind": 36,
        "parts": {
-        "couche": 1.0,
-        "sous_sommet": 1.0,
+        "couche": 0.25,
+        "sous_sommet": 0.0,
         "sec": 1.0,
         "inversion": 1.0,
-        "vent": 0.12,
-        "ciel": 0.53
+        "vent": 0.15,
+        "ciel": 1.0
+       }
+      }
+     }
+    },
+    {
+     "date": "2026-12-17",
+     "sunrise": "08:10",
+     "sea": 0,
+     "sky": 9,
+     "worth": 0,
+     "agreement": 100,
+     "top": null,
+     "deep": false,
+     "mid": 91,
+     "high": 0,
+     "persist": 0,
+     "models": {
+      "AROME": null,
+      "ICON-D2": {
+       "sea": 0,
+       "sky": 9,
+       "top": null,
+       "deep": false,
+       "low": 0,
+       "mid": 91,
+       "high": 0,
+       "rh_summit": 41,
+       "inversion": 6.8,
+       "wind": 52,
+       "parts": {
+        "couche": 0.0,
+        "sous_sommet": 0.0,
+        "sec": 1.0,
+        "inversion": 1.0,
+        "vent": 0.0,
+        "ciel": 0.09
        }
       }
      }
@@ -403,111 +346,92 @@
    "valley_id": "gresivaudan",
    "days": [
     {
-     "date": "2026-12-15",
-     "sunrise": "08:08",
-     "sea": 35,
-     "sky": 80,
-     "worth": 31,
-     "agreement": 6,
-     "top": 691,
-     "deep": false,
-     "mid": 0,
-     "high": 33,
-     "persist": 0,
-     "models": {
-      "AROME": {
-       "sea": 0,
-       "sky": 62,
-       "top": null,
-       "deep": false,
-       "low": 0,
-       "mid": 0,
-       "high": 63,
-       "rh_summit": 56,
-       "inversion": 16.0,
-       "wind": 22,
-       "parts": {
-        "couche": 0.0,
-        "sous_sommet": 0.0,
-        "sec": 1.0,
-        "inversion": 1.0,
-        "vent": 0.72,
-        "ciel": 0.62
-       }
-      },
-      "ICON-D2": {
-       "sea": 94,
-       "sky": 98,
-       "top": 691,
-       "deep": false,
-       "low": 100,
-       "mid": 0,
-       "high": 3,
-       "rh_summit": 52,
-       "inversion": 15.3,
-       "wind": 20,
-       "parts": {
-        "couche": 1.0,
-        "sous_sommet": 1.0,
-        "sec": 1.0,
-        "inversion": 1.0,
-        "vent": 0.82,
-        "ciel": 0.98
-       }
-      }
-     }
-    },
-    {
      "date": "2026-12-16",
      "sunrise": "08:09",
      "sea": 0,
-     "sky": 96,
+     "sky": 100,
      "worth": 0,
      "agreement": 100,
      "top": null,
      "deep": false,
      "mid": 0,
-     "high": 6,
+     "high": 0,
      "persist": 0,
      "models": {
       "AROME": {
        "sea": 0,
-       "sky": 95,
+       "sky": 100,
        "top": null,
        "deep": false,
        "low": 0,
        "mid": 0,
-       "high": 8,
-       "rh_summit": 34,
-       "inversion": 16.1,
-       "wind": 42,
+       "high": 0,
+       "rh_summit": 32,
+       "inversion": 16.6,
+       "wind": 41,
        "parts": {
         "couche": 0.0,
         "sous_sommet": 0.0,
         "sec": 1.0,
         "inversion": 1.0,
         "vent": 0.0,
-        "ciel": 0.95
+        "ciel": 1.0
        }
       },
       "ICON-D2": {
        "sea": 0,
-       "sky": 98,
+       "sky": 100,
        "top": null,
        "deep": false,
-       "low": 3,
+       "low": 0,
        "mid": 0,
-       "high": 4,
+       "high": 0,
        "rh_summit": 43,
-       "inversion": 15.6,
-       "wind": 33,
+       "inversion": 15.0,
+       "wind": 31,
        "parts": {
         "couche": 0.0,
         "sous_sommet": 0.0,
         "sec": 1.0,
         "inversion": 1.0,
-        "vent": 0.3,
-        "ciel": 0.98
+        "vent": 0.38,
+        "ciel": 1.0
+       }
+      }
+     }
+    },
+    {
+     "date": "2026-12-17",
+     "sunrise": "08:10",
+     "sea": 0,
+     "sky": 59,
+     "worth": 0,
+     "agreement": 100,
+     "top": null,
+     "deep": false,
+     "mid": 39,
+     "high": 3,
+     "persist": 0,
+     "models": {
+      "AROME": null,
+      "ICON-D2": {
+       "sea": 0,
+       "sky": 59,
+       "top": null,
+       "deep": false,
+       "low": 0,
+       "mid": 39,
+       "high": 3,
+       "rh_summit": 33,
+       "inversion": 9.1,
+       "wind": 48,
+       "parts": {
+        "couche": 0.0,
+        "sous_sommet": 0.0,
+        "sec": 1.0,
+        "inversion": 1.0,
+        "vent": 0.0,
+        "ciel": 0.59
        }
       }
      }
@@ -526,111 +450,92 @@
    "valley_id": "grenoble",
    "days": [
     {
-     "date": "2026-12-15",
-     "sunrise": "08:08",
-     "sea": 20,
-     "sky": 69,
-     "worth": 17,
-     "agreement": 46,
-     "top": 709,
-     "deep": false,
-     "mid": 0,
-     "high": 52,
-     "persist": 0,
-     "models": {
-      "AROME": {
-       "sea": 0,
-       "sky": 40,
-       "top": null,
-       "deep": false,
-       "low": 0,
-       "mid": 0,
-       "high": 100,
-       "rh_summit": 56,
-       "inversion": 17.0,
-       "wind": 20,
-       "parts": {
-        "couche": 0.0,
-        "sous_sommet": 0.0,
-        "sec": 1.0,
-        "inversion": 1.0,
-        "vent": 0.81,
-        "ciel": 0.4
-       }
-      },
-      "ICON-D2": {
-       "sea": 54,
-       "sky": 98,
-       "top": 709,
-       "deep": false,
-       "low": 50,
-       "mid": 0,
-       "high": 3,
-       "rh_summit": 56,
-       "inversion": 13.4,
-       "wind": 17,
-       "parts": {
-        "couche": 0.45,
-        "sous_sommet": 1.0,
-        "sec": 1.0,
-        "inversion": 1.0,
-        "vent": 0.91,
-        "ciel": 0.98
-       }
-      }
-     }
-    },
-    {
      "date": "2026-12-16",
      "sunrise": "08:09",
-     "sea": 25,
-     "sky": 76,
-     "worth": 22,
-     "agreement": 33,
-     "top": 486,
+     "sea": 0,
+     "sky": 100,
+     "worth": 0,
+     "agreement": 100,
+     "top": null,
      "deep": false,
      "mid": 0,
-     "high": 39,
+     "high": 0,
      "persist": 0,
      "models": {
       "AROME": {
        "sea": 0,
-       "sky": 100,
+       "sky": 99,
        "top": null,
        "deep": false,
        "low": 0,
        "mid": 0,
-       "high": 0,
-       "rh_summit": 34,
-       "inversion": 16.3,
+       "high": 1,
+       "rh_summit": 38,
+       "inversion": 16.6,
        "wind": 37,
        "parts": {
         "couche": 0.0,
         "sous_sommet": 0.0,
         "sec": 1.0,
         "inversion": 1.0,
-        "vent": 0.11,
-        "ciel": 1.0
+        "vent": 0.12,
+        "ciel": 0.99
        }
       },
       "ICON-D2": {
-       "sea": 67,
-       "sky": 53,
-       "top": 486,
+       "sea": 0,
+       "sky": 100,
+       "top": null,
        "deep": false,
-       "low": 100,
+       "low": 96,
        "mid": 0,
-       "high": 78,
-       "rh_summit": 42,
-       "inversion": 14.6,
-       "wind": 38,
+       "high": 0,
+       "rh_summit": 41,
+       "inversion": 15.1,
+       "wind": 37,
        "parts": {
-        "couche": 1.0,
-        "sous_sommet": 1.0,
+        "couche": 0.25,
+        "sous_sommet": 0.0,
         "sec": 1.0,
         "inversion": 1.0,
-        "vent": 0.09,
-        "ciel": 0.53
+        "vent": 0.12,
+        "ciel": 1.0
+       }
+      }
+     }
+    },
+    {
+     "date": "2026-12-17",
+     "sunrise": "08:10",
+     "sea": 0,
+     "sky": 9,
+     "worth": 0,
+     "agreement": 100,
+     "top": null,
+     "deep": false,
+     "mid": 91,
+     "high": 0,
+     "persist": 0,
+     "models": {
+      "AROME": null,
+      "ICON-D2": {
+       "sea": 0,
+       "sky": 9,
+       "top": null,
+       "deep": false,
+       "low": 0,
+       "mid": 91,
+       "high": 0,
+       "rh_summit": 35,
+       "inversion": 7.1,
+       "wind": 50,
+       "parts": {
+        "couche": 0.0,
+        "sous_sommet": 0.0,
+        "sec": 1.0,
+        "inversion": 1.0,
+        "vent": 0.0,
+        "ciel": 0.09
        }
       }
      }
@@ -648,61 +553,6 @@
    "valley": "Trièves",
    "valley_id": "trieves",
    "days": [
-    {
-     "date": "2026-12-15",
-     "sunrise": "08:08",
-     "sea": 0,
-     "sky": 69,
-     "worth": 0,
-     "agreement": 100,
-     "top": null,
-     "deep": false,
-     "mid": 0,
-     "high": 52,
-     "persist": 0,
-     "models": {
-      "AROME": {
-       "sea": 0,
-       "sky": 40,
-       "top": null,
-       "deep": false,
-       "low": 0,
-       "mid": 0,
-       "high": 100,
-       "rh_summit": 49,
-       "inversion": 15.3,
-       "wind": 9,
-       "parts": {
-        "couche": 0.0,
-        "sous_sommet": 0.0,
-        "sec": 1.0,
-        "inversion": 1.0,
-        "vent": 1.0,
-        "ciel": 0.4
-       }
-      },
-      "ICON-D2": {
-       "sea": 0,
-       "sky": 98,
-       "top": null,
-       "deep": false,
-       "low": 0,
-       "mid": 0,
-       "high": 3,
-       "rh_summit": 56,
-       "inversion": 13.4,
-       "wind": 10,
-       "parts": {
-        "couche": 0.0,
-        "sous_sommet": 0.0,
-        "sec": 1.0,
-        "inversion": 1.0,
-        "vent": 1.0,
-        "ciel": 0.98
-       }
-      }
-     }
-    },
     {
      "date": "2026-12-16",
      "sunrise": "08:08",
@@ -724,8 +574,8 @@
        "low": 0,
        "mid": 0,
        "high": 0,
-       "rh_summit": 35,
-       "inversion": 9.9,
+       "rh_summit": 38,
+       "inversion": 9.6,
        "wind": 33,
        "parts": {
         "couche": 0.0,
@@ -745,15 +595,51 @@
        "mid": 0,
        "high": 0,
        "rh_summit": 40,
-       "inversion": 8.8,
-       "wind": 30,
+       "inversion": 10.0,
+       "wind": 32,
        "parts": {
         "couche": 0.0,
         "sous_sommet": 0.0,
         "sec": 1.0,
         "inversion": 1.0,
-        "vent": 0.42,
+        "vent": 0.33,
         "ciel": 1.0
+       }
+      }
+     }
+    },
+    {
+     "date": "2026-12-17",
+     "sunrise": "08:09",
+     "sea": 0,
+     "sky": 24,
+     "worth": 0,
+     "agreement": 100,
+     "top": null,
+     "deep": false,
+     "mid": 75,
+     "high": 1,
+     "persist": 0,
+     "models": {
+      "AROME": null,
+      "ICON-D2": {
+       "sea": 0,
+       "sky": 24,
+       "top": null,
+       "deep": false,
+       "low": 0,
+       "mid": 75,
+       "high": 1,
+       "rh_summit": 36,
+       "inversion": 4.5,
+       "wind": 51,
+       "parts": {
+        "couche": 0.0,
+        "sous_sommet": 0.0,
+        "sec": 1.0,
+        "inversion": 0.79,
+        "vent": 0.0,
+        "ciel": 0.24
        }
       }
      }
@@ -762,29 +648,17 @@
   }
  ],
  "days": [
-  "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "sunrises": [
-  "2026-12-15T08:08",
   "2026-12-16T08:08",
-  "2026-12-16T08:09"
+  "2026-12-16T08:09",
+  "2026-12-17T08:09",
+  "2026-12-17T08:10"
  ],
  "timeline": {
   "hours": [
-   "2026-12-14T23:00",
-   "2026-12-15T00:00",
-   "2026-12-15T01:00",
-   "2026-12-15T02:00",
-   "2026-12-15T03:00",
-   "2026-12-15T04:00",
-   "2026-12-15T05:00",
-   "2026-12-15T06:00",
-   "2026-12-15T07:00",
-   "2026-12-15T08:00",
-   "2026-12-15T09:00",
-   "2026-12-15T10:00",
-   "2026-12-15T11:00",
    "2026-12-15T12:00",
    "2026-12-15T13:00",
    "2026-12-15T14:00",
@@ -808,7 +682,31 @@
    "2026-12-16T08:00",
    "2026-12-16T09:00",
    "2026-12-16T10:00",
-   "2026-12-16T11:00"
+   "2026-12-16T11:00",
+   "2026-12-16T12:00",
+   "2026-12-16T13:00",
+   "2026-12-16T14:00",
+   "2026-12-16T15:00",
+   "2026-12-16T16:00",
+   "2026-12-16T17:00",
+   "2026-12-16T18:00",
+   "2026-12-16T19:00",
+   "2026-12-16T20:00",
+   "2026-12-16T21:00",
+   "2026-12-16T22:00",
+   "2026-12-16T23:00",
+   "2026-12-17T00:00",
+   "2026-12-17T01:00",
+   "2026-12-17T02:00",
+   "2026-12-17T03:00",
+   "2026-12-17T04:00",
+   "2026-12-17T05:00",
+   "2026-12-17T06:00",
+   "2026-12-17T07:00",
+   "2026-12-17T08:00",
+   "2026-12-17T09:00",
+   "2026-12-17T10:00",
+   "2026-12-17T11:00"
   ],
   "valleys": {
    "grenoble": [
@@ -818,95 +716,15 @@
      "layers": [],
      "low": 0,
      "mid": 0,
-     "high": 100
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 25,
-     "mid": 0,
-     "high": 38
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 14,
-     "mid": 0,
-     "high": 50
-    },
-    {
-     "top": 488,
-     "deep": false,
-     "layers": [],
-     "low": 32,
-     "mid": 0,
-     "high": 52
-    },
-    {
-     "top": 595,
-     "deep": false,
-     "layers": [],
-     "low": 20,
-     "mid": 0,
-     "high": 53
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 18,
-     "mid": 0,
-     "high": 53
-    },
-    {
-     "top": 525,
-     "deep": false,
-     "layers": [],
-     "low": 29,
-     "mid": 0,
      "high": 2
     },
     {
-     "top": 616,
-     "deep": false,
-     "layers": [],
-     "low": 24,
-     "mid": 0,
-     "high": 2
-    },
-    {
-     "top": 615,
-     "deep": false,
-     "layers": [],
-     "low": 25,
-     "mid": 0,
-     "high": 52
-    },
-    {
-     "top": 584,
-     "deep": false,
-     "layers": [],
-     "low": 24,
-     "mid": 0,
-     "high": 52
-    },
-    {
      "top": null,
      "deep": false,
      "layers": [],
-     "low": 16,
+     "low": 0,
      "mid": 0,
-     "high": 51
+     "high": 12
     },
     {
      "top": null,
@@ -914,7 +732,7 @@
      "layers": [],
      "low": 0,
      "mid": 0,
-     "high": 17
+     "high": 6
     },
     {
      "top": null,
@@ -922,7 +740,7 @@
      "layers": [],
      "low": 0,
      "mid": 0,
-     "high": 0
+     "high": 1
     },
     {
      "top": null,
@@ -930,7 +748,7 @@
      "layers": [],
      "low": 0,
      "mid": 0,
-     "high": 22
+     "high": 11
     },
     {
      "top": null,
@@ -938,515 +756,23 @@
      "layers": [],
      "low": 0,
      "mid": 0,
-     "high": 26
+     "high": 9
     },
     {
      "top": null,
      "deep": false,
      "layers": [],
      "low": 0,
-     "mid": 0,
-     "high": 30
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 4
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 10
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 35
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 49
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 14
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 39,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 8
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 20
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 42,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 44,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 50,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": 460,
-     "deep": false,
-     "layers": [],
-     "low": 50,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": 482,
-     "deep": false,
-     "layers": [],
-     "low": 50,
-     "mid": 0,
-     "high": 39
-    },
-    {
-     "top": 466,
-     "deep": false,
-     "layers": [],
-     "low": 50,
-     "mid": 0,
-     "high": 19
-    },
-    {
-     "top": 472,
-     "deep": false,
-     "layers": [],
-     "low": 58,
      "mid": 0,
      "high": 28
     },
     {
-     "top": 448,
-     "deep": false,
-     "layers": [],
-     "low": 70,
-     "mid": 0,
-     "high": 58
-    }
-   ],
-   "gresivaudan": [
-    {
      "top": null,
      "deep": false,
      "layers": [],
      "low": 0,
      "mid": 0,
-     "high": 100
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 52
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 50,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 50,
-     "mid": 0,
-     "high": 2
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 22,
-     "mid": 0,
-     "high": 52
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 39,
-     "mid": 0,
-     "high": 54
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 40,
-     "mid": 0,
-     "high": 52
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 50,
-     "mid": 0,
-     "high": 16
-    },
-    {
-     "top": 557,
-     "deep": false,
-     "layers": [],
-     "low": 50,
-     "mid": 0,
-     "high": 2
-    },
-    {
-     "top": 543,
-     "deep": false,
-     "layers": [],
-     "low": 50,
-     "mid": 0,
-     "high": 33
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 50,
-     "mid": 0,
-     "high": 52
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 50,
-     "mid": 0,
-     "high": 52
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 49,
-     "mid": 0,
-     "high": 9
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 6
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 50
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 10
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 9
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 5
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 38
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 49
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 48
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 10
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 33,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 50,
-     "mid": 0,
-     "high": 4
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 39,
-     "mid": 0,
-     "high": 3
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 50,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 40,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 2
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 2,
-     "mid": 0,
-     "high": 6
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 18,
-     "mid": 0,
-     "high": 4
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 34
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 52
-    }
-   ],
-   "trieves": [
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 52
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 52
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 52
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 52
+     "high": 44
     },
     {
      "top": null,
@@ -1462,7 +788,31 @@
      "layers": [],
      "low": 0,
      "mid": 0,
-     "high": 19
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 42,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 52,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 40,
+     "mid": 0,
+     "high": 0
     },
     {
      "top": null,
@@ -1470,31 +820,7 @@
      "layers": [],
      "low": 0,
      "mid": 0,
-     "high": 2
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 52
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 52
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 12,
-     "mid": 0,
-     "high": 52
+     "high": 0
     },
     {
      "top": null,
@@ -1502,47 +828,95 @@
      "layers": [],
      "low": 20,
      "mid": 0,
-     "high": 38
+     "high": 25
     },
     {
      "top": null,
      "deep": false,
      "layers": [],
-     "low": 0,
+     "low": 32,
      "mid": 0,
-     "high": 46
+     "high": 28
     },
     {
      "top": null,
      "deep": false,
      "layers": [],
-     "low": 0,
+     "low": 44,
      "mid": 0,
-     "high": 50
+     "high": 0
     },
     {
      "top": null,
      "deep": false,
      "layers": [],
-     "low": 0,
+     "low": 46,
      "mid": 0,
-     "high": 16
+     "high": 0
     },
     {
      "top": null,
      "deep": false,
      "layers": [],
-     "low": 0,
+     "low": 34,
      "mid": 0,
-     "high": 14
+     "high": 0
     },
     {
      "top": null,
      "deep": false,
      "layers": [],
-     "low": 0,
+     "low": 48,
      "mid": 0,
-     "high": 20
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 48,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 50,
+     "mid": 0,
+     "high": 28
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 52,
+     "mid": 0,
+     "high": 2
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 54,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 51,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 32,
+     "mid": 0,
+     "high": 68
     },
     {
      "top": null,
@@ -1558,7 +932,7 @@
      "layers": [],
      "low": 0,
      "mid": 0,
-     "high": 49
+     "high": 54
     },
     {
      "top": null,
@@ -1566,7 +940,7 @@
      "layers": [],
      "low": 0,
      "mid": 0,
-     "high": 50
+     "high": 100
     },
     {
      "top": null,
@@ -1574,47 +948,15 @@
      "layers": [],
      "low": 0,
      "mid": 0,
-     "high": 50
+     "high": 51
     },
     {
      "top": null,
      "deep": false,
      "layers": [],
-     "low": 0,
+     "low": 26,
      "mid": 0,
-     "high": 36
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 0
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 0
+     "high": 4
     },
     {
      "top": null,
@@ -1630,22 +972,6 @@
      "layers": [],
      "low": 0,
      "mid": 0,
-     "high": 49
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
-     "high": 22
-    },
-    {
-     "top": null,
-     "deep": false,
-     "layers": [],
-     "low": 0,
-     "mid": 0,
      "high": 0
     },
     {
@@ -1653,7 +979,7 @@
      "deep": false,
      "layers": [],
      "low": 0,
-     "mid": 0,
+     "mid": 2,
      "high": 0
     },
     {
@@ -1661,8 +987,24 @@
      "deep": false,
      "layers": [],
      "low": 0,
-     "mid": 0,
-     "high": 0
+     "mid": 42,
+     "high": 6
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 16,
+     "high": 6
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 12,
+     "high": 25
     },
     {
      "top": null,
@@ -1670,6 +1012,14 @@
      "layers": [],
      "low": 0,
      "mid": 0,
+     "high": 38
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 41,
      "high": 0
     },
     {
@@ -1677,7 +1027,47 @@
      "deep": false,
      "layers": [],
      "low": 0,
-     "mid": 0,
+     "mid": 47,
+     "high": 43
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 54,
+     "high": 64
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 62,
+     "high": 92
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 82,
+     "high": 94
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 70,
+     "high": 78
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 91,
      "high": 0
     },
     {
@@ -1685,6 +1075,25 @@
      "deep": false,
      "layers": [],
      "low": 0,
+     "mid": 51,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 76,
+     "high": 0
+    },
+    null
+   ],
+   "gresivaudan": [
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 6,
      "mid": 0,
      "high": 1
     },
@@ -1692,7 +1101,31 @@
      "top": null,
      "deep": false,
      "layers": [],
-     "low": 0,
+     "low": 5,
+     "mid": 0,
+     "high": 46
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 27,
+     "mid": 0,
+     "high": 42
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 27,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 8,
      "mid": 0,
      "high": 0
     },
@@ -1703,7 +1136,715 @@
      "low": 0,
      "mid": 0,
      "high": 7
-    }
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 26
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 44
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 2,
+     "mid": 0,
+     "high": 12
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 10,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 10,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 10,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 3,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 2
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 46
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 32
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 6
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 1
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 49
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 6,
+     "mid": 0,
+     "high": 50
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 50
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 54
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 54
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 54
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 54
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 56
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 1,
+     "mid": 0,
+     "high": 54
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 2,
+     "mid": 0,
+     "high": 55
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 2,
+     "mid": 0,
+     "high": 54
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 1,
+     "mid": 0,
+     "high": 52
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 7,
+     "mid": 0,
+     "high": 52
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 1,
+     "mid": 0,
+     "high": 56
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 58
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 4,
+     "high": 54
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 6,
+     "high": 53
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 50
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 50
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 17,
+     "high": 52
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 39,
+     "high": 3
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 10,
+     "high": 20
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 39,
+     "high": 7
+    },
+    null
+   ],
+   "trieves": [
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 49
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 6
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 1
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 38
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 47
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 50
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 33
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 3
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 9
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 50
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 50
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 4
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 29
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 53
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 23,
+     "high": 64
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 34,
+     "high": 10
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 28,
+     "high": 8
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 50,
+     "high": 67
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 50,
+     "high": 100
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 50,
+     "high": 100
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 50,
+     "high": 100
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 47,
+     "high": 50
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 48,
+     "high": 50
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 6,
+     "high": 50
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 27,
+     "high": 18
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 42,
+     "high": 2
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 59,
+     "high": 70
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 91,
+     "high": 77
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 100,
+     "high": 100
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 50,
+     "high": 100
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 75,
+     "high": 1
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 52,
+     "high": 0
+    },
+    {
+     "top": null,
+     "deep": false,
+     "layers": [],
+     "low": 0,
+     "mid": 0,
+     "high": 98
+    },
+    null
    ]
   }
  }
